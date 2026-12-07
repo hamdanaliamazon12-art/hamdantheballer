@@ -126,6 +126,13 @@
     .contact-box{padding:30px}
     .player-card{max-width:360px}
   }
+
+html,body{overflow-x:clip}
+/* version switcher */
+.vswitch{display:inline-flex;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:3px;gap:2px;font:600 12px Inter,system-ui,sans-serif;letter-spacing:.2px}
+.vswitch a{padding:6px 11px;border-radius:999px;color:rgba(255,255,255,.72);text-decoration:none;opacity:1!important;transition:background .2s,color .2s}
+.vswitch a:hover{color:#fff}
+.vswitch a.on{background:#fff;color:#000}
 </style>
 </head>
 <body>
@@ -139,6 +146,7 @@
       <a href="#socials">Socials</a>
       <a href="#contact">Contact</a>
     </div>
+    <div class="vswitch" aria-label="Site version"><a href="/site1/" class="on">V1</a><a href="/site2/">V2</a><a href="/">V3</a></div>
   </div>
 </nav>
 
